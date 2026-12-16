@@ -160,11 +160,25 @@ def require_profile():
         return None
     return p
 
+
 def dataset(table):
     try:
-        return get_imported_dataset(table)
-    except Exception:
+        df = get_imported_dataset(table)
+
+        if table == "career_skills_dataset":
+            st.info(
+                f"Career Skills dataset loaded: {len(df)} records"
+            )
+
+        return df
+
+    except Exception as e:
+        st.error(
+            f"Database error for {table}: "
+            f"{type(e).__name__}: {e}"
+        )
         return pd.DataFrame()
+
 
 def skill_num(value):
     mapping = {"Beginner": 1, "Basic": 1, "Intermediate": 3, "Advanced": 5, "Expert": 5}
