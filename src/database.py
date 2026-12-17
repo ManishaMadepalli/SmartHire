@@ -45,6 +45,17 @@ def get_connection():
 # ==================================================
 # INITIALIZE DATABASE
 # ==================================================
+def seed_datasets():
+    datasets = {
+        "career_skills_dataset": "Career_Skills_Dataset.csv",
+        "placement_dataset": "Placement_Dataset.csv",
+    }
+    existing = list_imported_tables()
+
+    for table, filename in datasets.items():
+        path = ROOT / "datasets" / filename
+        if table not in existing and path.exists():
+            import_dataframe_to_sql(pd.read_csv(path), table)
 
 def init_db():
 
