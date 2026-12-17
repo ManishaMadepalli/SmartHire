@@ -1,7 +1,7 @@
 # SmartHire – Personalized Career Development Platform
 
 <p align="center">
-  <a href="https://smarthire-cdcpq2f3ehnnury5bsrm8b.streamlit.app/">
+  <a href="https://smarthire-625xa9njtpbwjotqobkezp.streamlit.app/">
     <strong>🚀 OPEN LIVE APPLICATION</strong>
   </a>
 </p>
@@ -21,7 +21,7 @@
 
 | Resource | Link |
 |---|---|
-| 🚀 Live Application | [Open SmartHire](https://smarthire-cdcpq2f3ehnnury5bsrm8b.streamlit.app/) |
+| 🚀 Live Application | [Open SmartHire](https://smarthire-625xa9njtpbwjotqobkezp.streamlit.app/) |
 | 💻 Source Code | [GitHub Repository](https://github.com/ManishaMadepalli/SmartHire) |
 | 📸 Application Screenshots | [View Screenshots](SmartHire_Personalized_Career_Platform/screenshots/) |
 | 📖 Documentation | [Project README](README.md) |
@@ -232,7 +232,7 @@ The application is deployed using **Streamlit Community Cloud**.
 
 **Live Application:**
 
-[🚀 Open SmartHire](https://smarthire-cdcpq2f3ehnnury5bsrm8b.streamlit.app/)
+[🚀 Open SmartHire](https://smarthire-625xa9njtpbwjotqobkezp.streamlit.app/)
 
 ## 🎓 Project Purpose
 
@@ -248,7 +248,7 @@ B.Tech Data Science Student | Aspiring Data Analyst
 
 - **GitHub Profile:** [Manisha Madepalli](https://github.com/ManishaMadepalli)
 - **Project Repository:** [SmartHire – Personalized Career Development Platform](https://github.com/ManishaMadepalli/SmartHire)
-- **Live Application:** [Open SmartHire](https://smarthire-cdcpq2f3ehnnury5bsrm8b.streamlit.app/)
+- **Live Application:** [Open SmartHire](https://smarthire-625xa9njtpbwjotqobkezp.streamlit.app/)
 
 ---
 
